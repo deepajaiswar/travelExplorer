@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Place Details - Place Explorer</title>
+	<link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+	<link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+	<link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap)" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<div class="app">
+		<header class="header">
+			<div class="header-content">
+				<a href="index.html" class="logo">
+					<span class="logo-icon">◈</span>
+					<span class="logo-text">Place Explorer</span>
+				</a>
+			</div>
+		</header>
+
+		<main class="main details-main">
+			<a href="index.html" class="back-link">
+				<svg class="back-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+					<path d="m15 18-6-6 6-6"/>
+				</svg>
+				<span>Back to all places</span>
+			</a>
+
+			<article class="details-card" id="details-card">
+				<!-- Content injected by JS -->
+			</article>
+
+			<div class="error-state" id="error-state">
+				<span class="error-icon">⚠️</span>
+				<p class="error-text">Place not found</p>
+				<a href="index.html" class="btn-primary">Go back home</a>
+			</div>
+		</main>
+	</div>
+
+	<script src="js/details.js"></script>
+</body>
+</html>

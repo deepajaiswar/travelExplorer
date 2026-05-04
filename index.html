@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Explorer</title>
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">Place Explorer</span>
+                </a>
+                <div class="search-wrapper">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="m21 21-4.35-4.35"/>
+                    </svg>
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        class="search-input" 
+                        placeholder="Search places..."
+                        autocomplete="off"
+                    >
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="filters-section">
+                <div class="filters" id="category-filters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="food">Food</button>
+                    <button class="filter-btn" data-category="cafe">Cafe</button>
+                    <button class="filter-btn" data-category="travel">Travel</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <p class="results-count" id="results-count"></p>
+                <div class="places-grid" id="places-grid"></div>
+                <div class="empty-state" id="empty-state">
+                    <span class="empty-icon">🔍</span>
+                    <p class="empty-text">No places found</p>
+                    <p class="empty-hint">Try adjusting your search or filters</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
